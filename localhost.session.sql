@@ -1,0 +1,1 @@
+DELETE FROM `teacher` WHERE 1=1;
