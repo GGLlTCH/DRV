@@ -1,42 +1,42 @@
 # sv
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+Всё необходимое для создания проекта на Svelte, на базе [`sv`](https://github.com/sveltejs/cli).
 
-## Creating a project
+## Создание проекта
 
-If you're seeing this, you've probably already done this step. Congrats!
+Если вы видите это, значит, вы, скорее всего, уже выполнили этот шаг. Поздравляем!
 
 ```sh
-# create a new project
+# создать новый проект
 npx sv create my-app
 ```
 
-To recreate this project with the same configuration:
+Чтобы пересоздать этот проект с той же конфигурацией:
 
 ```sh
-# recreate this project
+# пересоздать этот проект
 bun x sv@0.15.3 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:typography,forms" sveltekit-adapter="adapter:node" --install bun glitch
 ```
 
-## Developing
+## Разработка
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+После того как вы создали проект и установили зависимости с помощью `npm install` (или `pnpm install`, или `yarn`), запустите сервер разработки:
 
 ```sh
 npm run dev
 
-# or start the server and open the app in a new browser tab
+# или запустить сервер и открыть приложение в новой вкладке браузера
 npm run dev -- --open
 ```
 
-## Building
+## Сборка
 
-To create a production version of your app:
+Чтобы создать production-версию вашего приложения:
 
 ```sh
 npm run build
 ```
 
-You can preview the production build with `npm run preview`.
+Вы можете просмотреть production-сборку с помощью `npm run preview`.
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+> Для развертывания вашего приложения может потребоваться установить [адаптер](https://svelte.dev/docs/kit/adapters) для целевой среды.
